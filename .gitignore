@@ -1,0 +1,21 @@
+# Secrets and Environment Configuration
+.env
+
+# Database Files
+*.db
+*.sqlite3
+
+# Python Bytecode and Caching
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Data Exports and OS Files
+exported_social_posts.csv
+.DS_Store
+Thumbs.db
